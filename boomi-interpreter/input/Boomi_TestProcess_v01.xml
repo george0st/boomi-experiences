@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?><Component xmlns:bns="http://api.platform.boomi.com/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" branchId="Qjfsdfefdss" branchName="main" componentId="aaa78553-1111-1111-11aa-0a0a0a0a0a0a" createdBy="noname@noname.eu" createdDate="2026-12-01T2:05:03Z" currentVersion="true" deleted="false" folderFullPath="noname/Global/Sandbox/noname/T01" folderId="ffsdf4555555" folderName="T01" modifiedBy="noname@noname.eu" modifiedDate="2026-12-01T12:43:22Z" name="TestProcess" type="process" version="7">
+  <bns:encryptedValues/>
+  <bns:description/>
+  <bns:object>
+    <process allowSimultaneous="false" enableUserLog="false" processLogOnErrorOnly="false" purgeDataImmediately="false" stopProcessingIfZeroDocuments="true" updateRunDates="true" workload="general">
+      <shapes>
+        <shape image="start" name="shape1" shapetype="start" userlabel="Start" x="0.0" y="0.0">
+          <configuration>
+            <noaction/>
+          </configuration>
+          <dragpoints>
+            <dragpoint name="shape1.dragpoint1" toShape="shape4" x="0.0" y="0.0"/>
+          </dragpoints>
+        </shape>
+        <shape image="documentproperties_icon" name="shape4" shapetype="documentproperties" userlabel="Property" x="0.0" y="0.0">
+          <configuration>
+            <documentproperties>
+              <documentproperty defaultValue="" isDynamicCredential="false" isTradingPartner="false" name="Dynamic Process Property - DPP_Test" persist="false" propertyId="process.DPP_Test" shouldEncrypt="false">
+                <sourcevalues>
+                  <parametervalue key="1" usesEncryption="false" valueType="static">
+                    <staticparameter staticproperty="TEST"/>
+                  </parametervalue>
+                </sourcevalues>
+              </documentproperty>
+            </documentproperties>
+          </configuration>
+          <dragpoints>
+            <dragpoint name="shape4.dragpoint1" toShape="shape6" x="0.0" y="0.0"/>
+          </dragpoints>
+        </shape>
+        <shape image="stop_icon" name="shape5" shapetype="stop" userlabel="End" x="0.0" y="0.0">
+          <configuration>
+            <stop continue="true"/>
+          </configuration>
+          <dragpoints/>
+        </shape>
+        <shape image="notify_icon" name="shape6" shapetype="notify" userlabel="Notify" x="0.0" y="0.0">
+          <configuration>
+            <notify disableEvent="true" enableUserLog="false" perExecution="false" title="">
+              <notifyMessage>Testing output with usage Dynamic Process Propery: {1}</notifyMessage>
+              <notifyMessageLevel>INFO</notifyMessageLevel>
+              <notifyParameters>
+                <parametervalue key="0" usesEncryption="false" valueType="process">
+                  <processparameter processproperty="DPP_Test" processpropertydefaultvalue=""/>
+                </parametervalue>
+              </notifyParameters>
+            </notify>
+          </configuration>
+          <dragpoints>
+            <dragpoint name="shape6.dragpoint1" toShape="shape5" x="0.0" y="0.0"/>
+          </dragpoints>
+        </shape>
+      </shapes>
+    </process>
+  </bns:object>
+  <bns:processOverrides/>
+</Component>
