@@ -1,0 +1,32 @@
+"c:\Program Files\Amazon Corretto\jdk11.0.33_1\bin\java.exe" TestProcess.java >> ./output/java11_output.txt
+"c:\Program Files\Amazon Corretto\jdk11.0.33_1\bin\java.exe" TestProcess.java >> ./output/java11_output.txt
+"c:\Program Files\Amazon Corretto\jdk11.0.33_1\bin\java.exe" TestProcess.java >> ./output/java11_output.txt
+"c:\Program Files\Amazon Corretto\jdk11.0.33_1\bin\java.exe" TestProcess.java >> ./output/java11_output.txt
+"c:\Program Files\Amazon Corretto\jdk11.0.33_1\bin\java.exe" TestProcess.java >> ./output/java11_output.txt
+"c:\Program Files\Amazon Corretto\jdk11.0.33_1\bin\java.exe" TestProcess.java >> ./output/java11_output.txt
+"c:\Program Files\Amazon Corretto\jdk11.0.33_1\bin\java.exe" TestProcess.java >> ./output/java11_output.txt
+"c:\Program Files\Amazon Corretto\jdk11.0.33_1\bin\java.exe" TestProcess.java >> ./output/java11_output.txt
+"c:\Program Files\Amazon Corretto\jdk11.0.33_1\bin\java.exe" TestProcess.java >> ./output/java11_output.txt
+"c:\Program Files\Amazon Corretto\jdk11.0.33_1\bin\java.exe" TestProcess.java >> ./output/java11_output.txt
+
+"c:\Program Files\Amazon Corretto\jdk25.0.5_1\bin\java.exe" TestProcess.java >> ./output/java25_output.txt
+"c:\Program Files\Amazon Corretto\jdk25.0.5_1\bin\java.exe" TestProcess.java >> ./output/java25_output.txt
+"c:\Program Files\Amazon Corretto\jdk25.0.5_1\bin\java.exe" TestProcess.java >> ./output/java25_output.txt
+"c:\Program Files\Amazon Corretto\jdk25.0.5_1\bin\java.exe" TestProcess.java >> ./output/java25_output.txt
+"c:\Program Files\Amazon Corretto\jdk25.0.5_1\bin\java.exe" TestProcess.java >> ./output/java25_output.txt
+"c:\Program Files\Amazon Corretto\jdk25.0.5_1\bin\java.exe" TestProcess.java >> ./output/java25_output.txt
+"c:\Program Files\Amazon Corretto\jdk25.0.5_1\bin\java.exe" TestProcess.java >> ./output/java25_output.txt
+"c:\Program Files\Amazon Corretto\jdk25.0.5_1\bin\java.exe" TestProcess.java >> ./output/java25_output.txt
+"c:\Program Files\Amazon Corretto\jdk25.0.5_1\bin\java.exe" TestProcess.java >> ./output/java25_output.txt
+"c:\Program Files\Amazon Corretto\jdk25.0.5_1\bin\java.exe" TestProcess.java >> ./output/java25_output.txt
+
+"c:\Program Files\Amazon Corretto\jdk27.0.1_1\bin\java.exe" TestProcess.java >> ./output/java27_output.txt
+"c:\Program Files\Amazon Corretto\jdk27.0.1_1\bin\java.exe" TestProcess.java >> ./output/java27_output.txt
+"c:\Program Files\Amazon Corretto\jdk27.0.1_1\bin\java.exe" TestProcess.java >> ./output/java27_output.txt
+"c:\Program Files\Amazon Corretto\jdk27.0.1_1\bin\java.exe" TestProcess.java >> ./output/java27_output.txt
+"c:\Program Files\Amazon Corretto\jdk27.0.1_1\bin\java.exe" TestProcess.java >> ./output/java27_output.txt
+"c:\Program Files\Amazon Corretto\jdk27.0.1_1\bin\java.exe" TestProcess.java >> ./output/java27_output.txt
+"c:\Program Files\Amazon Corretto\jdk27.0.1_1\bin\java.exe" TestProcess.java >> ./output/java27_output.txt
+"c:\Program Files\Amazon Corretto\jdk27.0.1_1\bin\java.exe" TestProcess.java >> ./output/java27_output.txt
+"c:\Program Files\Amazon Corretto\jdk27.0.1_1\bin\java.exe" TestProcess.java >> ./output/java27_output.txt
+"c:\Program Files\Amazon Corretto\jdk27.0.1_1\bin\java.exe" TestProcess.java >> ./output/java27_output.txt
